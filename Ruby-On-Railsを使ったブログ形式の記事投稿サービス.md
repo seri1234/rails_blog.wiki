@@ -2,7 +2,7 @@
 
 ***
 
-###  成果物-Ruby On Railsを使ったブログ形式の記事投稿サービス
+###  成果物-Kohei's blog Ruby On Railsを使ったブログ形式の記事投稿サービス
 URL:  https://floating-oasis-67364.herokuapp.com/
 
 > ご自由に書き込みや削除をして動作確認してみてください。
