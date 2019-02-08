@@ -2,14 +2,15 @@
 
 ***
 
-###  成果物-Kohei's blog Ruby On Railsを使ったブログ形式の記事投稿サービス
+### Kohei's　Blogブログ形式の記事投稿サービス(Ruby on Railsを使っています)
 URL:  https://floating-oasis-67364.herokuapp.com/
 
-> ご自由に書き込みや削除をして動作確認してみてください。
+・以下は本サービスの使い方です
+  
+>[本作品の使い方と要点をまとめたスライドへのリンクです](https://docs.google.com/presentation/d/e/2PACX->1vRx8VMqn4zAxhX5QB_OKomRhFgxGSIj6bg1hECEIGLMyfFLZ_uyw7k7jyrk9rvwtGA8Uw0JUvvjQCmv/pub?start=false&loop=false&delayms=3000)
 
-本サービスの使い方です
 
-https://docs.google.com/presentation/d/e/2PACX-1vRx8VMqn4zAxhX5QB_OKomRhFgxGSIj6bg1hECEIGLMyfFLZ_uyw7k7jyrk9rvwtGA8Uw0JUvvjQCmv/embed?start=false&loop=false&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"
+> 
 
 
 ソースコードリポジトリ
@@ -33,7 +34,7 @@ Railsチュートリアルで作るツイッタークローンをベースとし
 
 node.js/expressで前に作った記事投稿サービスに続き、ブログ形式で記事投稿できるwebサービスです。
 
-サーバサイド側の使用言語/FWはRUby on Railsです。
+サーバサイド側の使用言語/FWはRuby on Railsです。
 
 同じものを作っても意味がないので、今回はより高度な技術要素を習得できるように、使っている技術レベルを上げて制作してみました。
 
