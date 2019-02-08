@@ -11,6 +11,7 @@ URL:  https://floating-oasis-67364.herokuapp.com/
 
 <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRx8VMqn4zAxhX5QB_OKomRhFgxGSIj6bg1hECEIGLMyfFLZ_uyw7k7jyrk9rvwtGA8Uw0JUvvjQCmv/embed?start=false&loop=false&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe> 
 
+
 ソースコードリポジトリ
 
 https://github.com/seri1234/rails_blog
