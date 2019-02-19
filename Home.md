@@ -5,18 +5,16 @@
 ### Kohei's　Blogブログ形式の記事投稿サービス(Ruby on Railsで作成)
 URL:  https://floating-oasis-67364.herokuapp.com/
 
-・以下は本サービスの使い方です
-  
-[本作品の使い方と、努力工夫した点をまとめたスライドへのリンクです](https://docs.google.com/presentation/d/e/2PACX-1vRx8VMqn4zAxhX5QB_OKomRhFgxGSIj6bg1hECEIGLMyfFLZ_uyw7k7jyrk9rvwtGA8Uw0JUvvjQCmv/pub?start=false&loop=false&delayms=3000)
-
-
+* 以下は本サービスの使い方です
 > 
-
-
-ソースコードリポジトリ
-
-https://github.com/seri1234/rails_blog
-
+>[本作品の使い方と工夫した点、努力した点をまとめたスライドへのリンク](https://docs.google.com/presentation/d/e/2PACX-1vRx8VMqn4zAxhX5QB_OKomRhFgxGSIj6bg1hECEIGLMyfFLZ_uyw7k7jyrk9rvwtGA8Uw0JUvvjQCmv/pub?start=false&loop=false&delayms=3000)
+>
+>ソースコードリポジトリ
+>https://github.com/seri1234/rails_blog
+>
+>制作過程のブログへのアウトプット:[はてなブログ](https://k9876.hatenablog.com/archive/category/%E6%88%90%E6%9E%9C%E7%89%A9%E3%81%AE%E5%88%B6%E4%BD%9C%E3%80%801%E4%BD%9C%E5%93%81%E7%9B%AE)
+>
+>Qiitaへのアウトプット https://qiita.com/seri1234
 
 ### 動作確認環境
 PC chromeバージョン: 71.0.3578.80　　スマホ iOS版 chromeバージョン47.02526.107
