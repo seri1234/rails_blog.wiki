@@ -7,7 +7,7 @@ URL:  https://floating-oasis-67364.herokuapp.com/
 
 ・以下は本サービスの使い方です
   
->[本作品の使い方と要点をまとめたスライドへのリンクです]https://docs.google.com/presentation/d/e/2PACX-1vRx8VMqn4zAxhX5QB_OKomRhFgxGSIj6bg1hECEIGLMyfFLZ_uyw7k7jyrk9rvwtGA8Uw0JUvvjQCmv/pub?start=false&loop=false&delayms=3000
+[本作品の使い方と、努力工夫した点をまとめたスライドへのリンクです](https://docs.google.com/presentation/d/e/2PACX-1vRx8VMqn4zAxhX5QB_OKomRhFgxGSIj6bg1hECEIGLMyfFLZ_uyw7k7jyrk9rvwtGA8Uw0JUvvjQCmv/pub?start=false&loop=false&delayms=3000)
 
 
 > 
