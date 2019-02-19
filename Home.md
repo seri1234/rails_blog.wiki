@@ -2,7 +2,7 @@
 
 ***
 
-### Kohei's　Blogブログ形式の記事投稿サービス(Ruby on Railsを使っています)
+### Kohei's　Blogブログ形式の記事投稿サービス(Ruby on Railsで作成)
 URL:  https://floating-oasis-67364.herokuapp.com/
 
 ・以下は本サービスの使い方です
@@ -139,5 +139,5 @@ webサイト
  * Stack Overflow  https://ja.stackoverflow.com/
  * Railsチュートリアル　　https://railstutorial.jp/
  * Ruby on Rails ガイド　　https://railsguides.jp/
-
+ * railsテスティングガイド https://railsguides.jp/testing.html
 ***
